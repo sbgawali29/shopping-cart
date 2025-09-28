@@ -1,0 +1,86 @@
+@import './variables';
+.cart {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 4rem;
+
+  &__items,
+  &__summary {
+    flex: 1 1 300px;
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  &__item {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+
+    img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    &__details {
+      flex: 1;
+
+      h3 {
+        margin: 0;
+        font-size: 1rem;
+      }
+
+      .cart__quantity {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+
+        button {
+          padding: 0.3rem 0.6rem;
+          background: #eee;
+          border: none;
+          cursor: pointer;
+        }
+
+        span {
+          font-weight: bold;
+        }
+      }
+
+      p {
+        margin: 0.3rem 0;
+      }
+    }
+  }
+
+  &__summary {
+    h2 {
+      margin-bottom: 1rem;
+    }
+
+    p {
+      margin: 0.5rem 0;
+    }
+
+    .checkout-btn {
+      margin-top: 1rem;
+      padding: 0.8rem 1.2rem;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .cart {
+    flex-direction: column;
+  }
+}
